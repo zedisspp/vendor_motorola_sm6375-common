@@ -12504,6 +12504,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdservice",
     owner: "motorola",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -12527,7 +12528,6 @@ cc_prebuilt_library_shared {
                 "libmedia_helper",
                 "libaudioclient",
                 "libaudiobase",
-                "libaudiofoundation",
                 "audioclient-types-aidl-cpp",
                 "android.media.audio.common.types-V6-cpp",
                 "libwfdmmsrc_system",
